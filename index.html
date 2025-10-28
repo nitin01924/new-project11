@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <style>
+      body{
+        background-color: black;
+      }
+        .container {
+          height: 100vh;
+          width: 100%;
+            border: 2px solid black;
+            display: grid;
+            /* grid-template-columns: [pehla] 120px [doosra] 100px [t]; */
+            /* grid-template-rows: 100px 100px 100px; */
+            /* grid-template-columns: repeat(4, minmax(100px, 1fr)); */
+                grid-template-columns: 15% 35% 40% 10%;
+            grid-template-columns: repeat(4);
+            grid-template-rows: repeat(3);
+            grid-template-rows: 10vh 50vh 40vh;
+            /* gap: 34px; */
+            /* row-gap: 10px;
+            column-gap: 44px; */
+            justify-items: center;
+            align-items: center;
+            background:url("mainimg.png");
+            background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+        }
+
+        .item {
+            border: 2px solid rgb(0, 255, 30);
+            height: 100%;
+            width: 100%;
+        }
+
+        .item-1 {
+            grid-row: 1/2;
+            color: white;
+          font-size: 30px;
+          display: flex;
+          align-content: center;
+          justify-content:center;
+          
+            /* overflow: hidden; */
+  /* word-wrap: break-word; */
+  /* word-break: break-word; */
+            
+        }
+        .item-4 {
+            grid-row: 1/2;
+           
+        }
+
+        .item-5{
+              grid-column: 1 / 5;
+        }
+        .item-6{
+          color: white;
+          align-content:end;
+          
+          grid-column: 1/5;
+          grid-row: 3/4;
+        }
+        .item-7{
+          grid-column: 1/2;
+          grid-row: 3/4;
+        }
+        .item-8{
+          grid-row: 3/4;
+          grid-column: 3/5;
+          color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" >
+        <div class="item item-1">logo </div>
+        <div class="item item-2" >2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div>
+        <div class="item item-6"><h2>created by</h2></div>
+        <div class="item item-7">7</div>
+        <div class="item item-8"><h1>heading</h1></div>
+    </div>
+</body>
+
+</html>
